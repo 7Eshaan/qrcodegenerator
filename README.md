@@ -8,9 +8,6 @@ A simple, modern, and user-friendly **QR Code Generator** built with Python usin
 - Preview the QR code instantly
 - Save the final QR code as a PNG file
 
-![Preview](preview.png)
-*(Example screenshot of the app in action)*
-
 ---
 
 ### Features
@@ -22,12 +19,6 @@ A simple, modern, and user-friendly **QR Code Generator** built with Python usin
 - Resizable logo placement in the center
 - Save generated QR code as high-quality PNG
 - Pre-filled default URL for quick testing
-
----
-
-### Screenshots
-
-<img src="screenshots/app.png" width="400" alt="QR Code Generator GUI">
 
 ---
 
